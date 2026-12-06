@@ -1,0 +1,404 @@
+/* ==========================================
+   ПЕЛЕНО-НЕБЕСНА ТА РОЖЕВА ПАЛІТРА
+   ========================================== */
+:root {
+    --sky-blue-main: #a2d2ff;
+    --sky-blue-light: #e8f4f8;
+    --sky-blue-soft: #bde0fe;
+    --pink-accent: #ffc6ff;
+    --pink-soft: #ffb7b2;
+    --pink-light: #fff0f5;
+    --text-dark: #2b2d42;
+    --text-muted: #5c677d;
+    --card-bg: #ffffff;
+    --border-soft: #e2ece9;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Georgia', 'Segoe UI', serif;
+    line-height: 1.8;
+    background-color: var(--sky-blue-light);
+    color: var(--text-dark);
+    padding-bottom: 50px;
+}
+
+/* Виділення тексту рожевим кольором */
+mark {
+    background-color: var(--pink-accent);
+    color: var(--text-dark);
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-weight: 500;
+}
+
+/* ==========================================
+   ШАПКА САЙТУ (Небесний градієнт)
+   ========================================== */
+.sticky-header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: linear-gradient(135deg, #bde0fe, #a2d2ff);
+    padding: 20px 10px;
+    box-shadow: 0 4px 15px rgba(162, 210, 255, 0.4);
+    text-align: center;
+}
+
+.sticky-header h1 {
+    font-family: 'Playfair Display', 'Georgia', serif;
+    font-size: 2.2rem;
+    color: #1d3557;
+    letter-spacing: 1px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 12px;
+}
+
+nav a {
+    color: #1d3557;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 6px 16px;
+    border-radius: 20px;
+    transition: all 0.3s ease;
+}
+
+nav a:hover, nav a.active {
+    background: white;
+    color: #e63946;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+/* ==========================================
+   ОСНОВНИЙ КОНТЕНТ
+   ========================================== */
+main {
+    max-width: 1000px;
+    margin: 35px auto;
+    background: var(--card-bg);
+    padding: 40px;
+    border-radius: 16px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.04);
+}
+
+h2 {
+    color: #1d3557;
+    font-size: 1.7rem;
+    margin-bottom: 18px;
+    border-bottom: 2px solid var(--pink-soft);
+    padding-bottom: 8px;
+    display: inline-block;
+}
+
+h3 {
+    color: #457b9d;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+p {
+    margin-bottom: 18px;
+    font-size: 1.05rem;
+}
+
+hr {
+    border: 0;
+    height: 1px;
+    background: linear-gradient(to right, transparent, var(--pink-soft), transparent);
+    margin: 35px 0;
+}
+
+/* Рожеві красиві цитати */
+blockquote {
+    background: var(--pink-light);
+    border-left: 4px solid var(--pink-soft);
+    margin: 25px 0;
+    padding: 20px 25px;
+    border-radius: 0 12px 12px 0;
+    font-style: italic;
+}
+
+blockquote p {
+    margin-bottom: 8px;
+    color: #333;
+}
+
+blockquote cite {
+    font-style: normal;
+    font-weight: bold;
+    color: #e63946;
+    font-size: 0.95rem;
+}
+
+/* Фігура з картинкою */
+figure {
+    float: right;
+    margin: 0 0 20px 25px;
+    text-align: center;
+    border: 1px solid var(--pink-soft);
+    padding: 10px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(255, 183, 178, 0.2);
+}
+
+figure img {
+    border-radius: 8px;
+}
+
+figcaption {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    margin-top: 8px;
+}
+
+/* ==========================================
+   ТАБЛИЦІ ТА ГАЛЕРЕЇ
+   ========================================== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+caption {
+    font-weight: bold;
+    margin-bottom: 10px;
+    text-align: left;
+    color: #1d3557;
+}
+
+th, td {
+    border: 1px solid #f0e6ef;
+    padding: 14px;
+    text-align: left;
+}
+
+th {
+    background-color: var(--sky-blue-soft);
+    color: #1d3557;
+}
+
+tbody tr:nth-child(even) {
+    background-color: var(--pink-light);
+}
+
+.photo-grid {
+    display: flex;
+    gap: 20px;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.photo-card {
+    flex: 1;
+    min-width: 240px;
+    border: 1px solid var(--sky-blue-soft);
+    border-radius: 12px;
+    padding: 15px;
+    text-align: center;
+    background: #fff;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.photo-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(162, 210, 255, 0.3);
+}
+
+.photo-card img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+/* ==========================================
+   ПОЗИЦІОНУВАННЯ ТА FLOAT
+   ========================================== */
+.clearfix::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+.float-box {
+    width: 140px;
+    text-align: center;
+    margin: 10px;
+}
+
+.float-box.left { float: left; margin-right: 20px; }
+.float-box.right { float: right; margin-left: 20px; }
+
+.position-demo-container {
+    position: relative;
+    height: 180px;
+    background: var(--pink-light);
+    border: 2px dashed var(--pink-soft);
+    margin: 25px 0;
+    border-radius: 12px;
+}
+
+.pos-card {
+    position: absolute;
+    padding: 15px 20px;
+    border-radius: 8px;
+    color: #1d3557;
+    font-size: 0.9rem;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+.pos-card.card1 {
+    top: 20px; left: 20px;
+    background: var(--sky-blue-soft);
+    z-index: 1;
+}
+
+.pos-card.card2 {
+    top: 60px; left: 90px;
+    background: var(--pink-accent);
+    z-index: 2;
+}
+
+/* ==========================================
+   ФОРМИ ДЛЯ ЧИТАЦЬКОГО КЛУБУ
+   ========================================== */
+.form-container {
+    padding: 30px;
+    border-radius: 14px;
+    margin-bottom: 30px;
+}
+
+.registration-card {
+    background-color: var(--sky-blue-light);
+    border: 1px solid var(--sky-blue-soft);
+}
+
+.feedback-card {
+    background-color: var(--pink-light);
+    border: 1px solid var(--pink-soft);
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 600;
+}
+
+input[type="text"], input[type="email"], input[type="password"],
+input[type="number"], input[type="tel"], input[type="url"], input[type="date"],
+select, textarea {
+    width: 100%;
+    padding: 12px 14px;
+    border: 2px solid var(--sky-blue-soft);
+    border-radius: 8px;
+    font-size: 0.95rem;
+    transition: all 0.3s;
+}
+
+input:focus, select:focus, textarea:focus {
+    outline: none;
+    border-color: #e63946;
+    box-shadow: 0 0 10px rgba(230, 57, 70, 0.2);
+}
+
+input:valid:not(:placeholder-shown) { border-color: #2a9d8f; }
+input:invalid:not(:placeholder-shown) { border-color: #e74c3c; }
+
+.btn {
+    padding: 12px 24px;
+    border: none;
+    border-radius: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, #a2d2ff, #bde0fe);
+    color: #1d3557;
+}
+
+.btn-primary:hover {
+    background: #e63946;
+    color: white;
+}
+
+.btn-secondary {
+    background: #e0e0e0;
+    color: #555;
+}
+
+/* МОДАЛЬНЕ ВІКНО ТА ВІДЖЕТ */
+.modal-overlay {
+    display: none;
+    position: fixed;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(4px);
+    z-index: 2000;
+}
+
+.modal-overlay:target {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-box {
+    background: #ffffff;
+    border: 2px solid var(--pink-soft);
+    padding: 35px;
+    border-radius: 16px;
+    width: 340px;
+    position: relative;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+}
+
+.modal-close {
+    position: absolute;
+    top: 12px; right: 18px;
+    font-size: 26px;
+    text-decoration: none;
+    color: #888;
+}
+
+.fixed-badge {
+    position: fixed;
+    bottom: 20px; right: 20px;
+    background: linear-gradient(135deg, #ffc6ff, #ffb7b2);
+    color: #1d3557;
+    padding: 14px 18px;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+    width: 170px;
+    font-size: 0.8rem;
+    font-weight: bold;
+    text-align: center;
+    z-index: 1500;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #1d3557;
+    color: white;
+    font-size: 0.9rem;
+    margin-top: 50px;
+}

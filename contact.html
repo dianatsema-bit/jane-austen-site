@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Джейн Остін — Клуб читачів</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header class="sticky-header">
+        <h1>Джейн Остін</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Головна</a></li>
+                <li><a href="works.html">Твори</a></li>
+                <li><a href="contact.html" class="active">Клуб читачів</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="intro-block">
+            <h2>Літературне товариство шанувальників</h2>
+            
+            <p>Ласкаво просимо до нашої спільноти! Ми об'єднуємо читачів, які захоплюються витонченим гумором та романтикою.Заповніть анкету нижче, щоб отримати електронне посвідчення члена нашого Клубу та отримувати щомісячну книжкову розсилку.</p>
+
+            <p>Усі ваші дані потрібні виключно для персоналізації профілю та надсилання листівок із цитатами Джейн Остін.</p>
+        </section>
+
+        <hr>
+
+        <section class="forms-section">
+     
+            <div class="form-container registration-card">
+                <h3>Анкета для реєстрації у Клубі читачів Джейн Остін</h3>
+                <form action="/submit" method="POST" enctype="multipart/form-data">
+                    
+                    <div class="form-group">
+                        <label for="fname">Ваше ім'я:</label>
+                        <input type="text" id="fname" name="fname" placeholder="Елізабет" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="lname">Прізвище:</label>
+                        <input type="text" id="lname" name="lname" placeholder="Беннет" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Стать:</label>
+                        <input type="radio" name="gender" value="female" checked> Жіноча
+                        <input type="radio" name="gender" value="male"> Чоловіча
+                    </div>
+
+                    <div class="form-group">
+                        <label for="age">Вік:</label>
+                        <input type="number" id="age" name="age" value="20" min="12" max="100">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="country">Країна проживання:</label>
+                        <select id="country" name="country" required>
+                            <option value="ua">Україна</option>
+                            <option value="uk">Великобританія</option>
+                            <option value="other">Інша країна</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Номер телефону:</label>
+                        <input type="tel" id="phone" name="phone" placeholder="+38(0XX)XXX-XX-XX">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Електронна пошта (для книжкової розсилки):</label>
+                        <input type="email" id="email" name="email" placeholder="email@example.com" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="pass">Придумайте пароль для входу:</label>
+                        <input type="password" id="pass" name="pass" minlength="8" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="avatar">Фото профілю (необов'язково):</label>
+                        <input type="file" id="avatar" name="avatar" accept=".jpg,.png">
+                    </div>
+
+                    <div class="form-group">
+                        <label>
+                            <input type="checkbox" name="terms" required> Я погоджуюся з правилами клубу
+                        </label>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary">Надіслати анкету</button>
+                    <button type="reset" class="btn btn-secondary">Очистити</button>
+                </form>
+            </div>
+
+            <!-- Форма зворотного зв'язку -->
+            <div class="form-container feedback-card">
+                <h3>Залишити повідомлення чи відгук:</h3>
+                <form action="/feedback" method="POST">
+                    <div class="form-group">
+                        <input type="text" name="fb_name" placeholder="Ваше ім'я" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" name="fb_email" placeholder="Ваш Email" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea name="fb_message" rows="4" placeholder="Ваше повідомлення або відгук..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Надіслати</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <div class="fixed-badge">
+        Клуб читачів завжди на зв'язку!
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Персональний сайт-присвята Джейн Остін</p>
+    </footer>
+
+</body>
+</html>
